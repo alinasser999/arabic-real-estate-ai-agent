@@ -2,6 +2,7 @@
 
 A Telegram-first AI assistant for a real-estate brokerage. It understands Egyptian-dialect Arabic, searches and edits property inventory under role-based permissions, and answers from approved company knowledge. Every write goes through a human confirmation step. The demo runs on fictional inventory with no company accounts required.
 
+[![CI](https://github.com/alinasser999/arabic-real-estate-ai-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/alinasser999/arabic-real-estate-ai-agent/actions/workflows/ci.yml)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Node.js 24](https://img.shields.io/badge/Node.js-24-339933?logo=node.js&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-768%20passing-brightgreen)
