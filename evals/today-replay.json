@@ -1,0 +1,12 @@
+[{"id":"above-150-rent","role":"broker","category":"search","critical":true,"turns":[
+ {"text":"محتاج شقة فوق ال150 متر في مدينتي مراحل b12 b10 او b15 ايجار","expect":{"tool":"search_properties"}},
+ {"text":"عاوز ايجار قانون او فاضي","expect":{"noOwnerData":true}}]},
+ {"id":"avg-b15","role":"broker","category":"stats","critical":true,"turns":[
+ {"text":"كام هو متوسط سعر شقق الb15 مساحة 100 متر","expect":{"noOwnerData":true}},
+ {"text":"اجمالي السعر","expect":{"noOwnerData":true}}]},
+ {"id":"group-86","role":"broker","category":"search","critical":true,"turns":[
+ {"text":"عايزه شقه 77 متر ف ال B8 مجموعه 86","expect":{"noOwnerData":true}},
+ {"text":"كام وحدة في مجموعة 86","expect":{"noOwnerData":true}}]},
+ {"id":"exact-85","role":"director","category":"search","critical":true,"turns":[
+ {"text":"تقول لي الشقق اللي مساحتها 85 متر في b1 و b10 كاش","expect":{"noOwnerData":true}},
+ {"text":"طيب ايه المراحل اللي فيها مساحات 85 متر","expect":{"noOwnerData":true}}]}]

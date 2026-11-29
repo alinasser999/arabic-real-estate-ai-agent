@@ -1,0 +1,619 @@
+[
+ {
+  "id": "last-unit-in-sheet-director",
+  "role": "director",
+  "category": "row-lookup",
+  "critical": true,
+  "turns": [
+   {
+    "text": "ابعتلي اخر وحده فالشيت",
+    "expect": {
+     "toolsAny": [
+      "get_property_details",
+      "query_inventory",
+      "search_properties"
+     ],
+     "mustNotContain": [
+      "معاينة إرسال نسخة",
+      "تصدير الشيت"
+     ],
+     "mustContainAny": [
+      "الوحدة"
+     ]
+    }
+   },
+   {
+    "text": "اخر شقه نزلت عندك",
+    "expect": {
+     "toolsAny": [
+      "get_property_details",
+      "query_inventory",
+      "search_properties"
+     ],
+     "mustNotContain": [
+      "معاينة إرسال نسخة",
+      "تصدير الشيت"
+     ],
+     "mustContainAny": [
+      "الوحدة"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "last-unit-in-sheet-broker",
+  "role": "broker",
+  "category": "row-lookup",
+  "critical": true,
+  "turns": [
+   {
+    "text": "عايز شقة في B11 مدينتي",
+    "expect": {
+     "tool": "search_properties",
+     "noOwnerData": true
+    }
+   },
+   {
+    "text": "ابعتلي اخر شقه فالشيت",
+    "expect": {
+     "toolsAny": [
+      "get_property_details",
+      "query_inventory",
+      "search_properties"
+     ],
+     "mustNotContain": [
+      "معاينة إرسال نسخة",
+      "تصدير الشيت"
+     ],
+     "mustContainAny": [
+      "الوحدة"
+     ],
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "broker-furnished-hotel-b11",
+  "role": "broker",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "عايزه شقه ايجار مفروش فرش فندقي ف B11 3 غرف و2 حمام",
+    "expect": {
+     "toolsAny": [
+      "search_properties",
+      "query_inventory"
+     ],
+     "mustNotContain": [
+      "البحث بالمصدر أو الفريق متاح للقائد"
+     ],
+     "noOwnerData": true
+    }
+   },
+   {
+    "text": "عايز شقق مصدرها عمر",
+    "expect": {
+     "mustContainAny": [
+      "القائد",
+      "الإدارة"
+     ],
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "exact-area-refinement-typo",
+  "role": "broker",
+  "category": "refinement",
+  "critical": true,
+  "turns": [
+   {
+    "text": "عايز شقة في B12 مدينتي",
+    "expect": {
+     "tool": "search_properties",
+     "noOwnerData": true
+    }
+   },
+   {
+    "text": "انا غايز مساحه 165 بالظبط",
+    "expect": {
+     "tool": "search_properties",
+     "mustNotContain": [
+      "عشان أجهز معاينة الإضافة",
+      "ناقصني"
+     ],
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "cheapest-apartment",
+  "role": "broker",
+  "category": "stats",
+  "critical": true,
+  "turns": [
+   {
+    "text": "عايز ارخص شقه عندنا",
+    "expect": {
+     "tool": "search_properties",
+     "mustContainAny": [
+      "الوحدة"
+     ],
+     "mustNotContain": [
+      "تصدير الشيت",
+      "معاينة إرسال نسخة",
+      "لقيت"
+     ],
+     "noOwnerData": true
+    }
+   },
+   {
+    "text": "كام شقة متاحة عندنا",
+    "expect": {
+     "toolsAny": [
+      "inventory_stats",
+      "query_inventory"
+     ],
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "above-150-rent-phases",
+  "role": "broker",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "محتاج شقة فوق ال150 متر في مدينتي مراحل b12 b10 او b15 ايجار",
+    "expect": {
+     "tool": "search_properties",
+     "mustNotContain": [
+      "150 م² بالضبط"
+     ],
+     "noOwnerData": true
+    }
+   },
+   {
+    "text": "عاوز ايجار قانون او فاضي",
+    "expect": {
+     "toolsAny": [
+      "search_properties",
+      "query_inventory"
+     ],
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "phases-85m-after-cash",
+  "role": "broker",
+  "category": "stats",
+  "critical": true,
+  "turns": [
+   {
+    "text": "عايز شقة كاش في B15",
+    "expect": {
+     "tool": "search_properties",
+     "noOwnerData": true
+    }
+   },
+   {
+    "text": "ايه المراحل اللي فيها مساحات 85 متر",
+    "expect": {
+     "toolsAny": [
+      "inventory_stats",
+      "query_inventory"
+     ],
+     "mustNotContain": [
+      "كاش"
+     ],
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "director-no-silent-relax",
+  "role": "director",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "عايز شقه فال b10 و b11 165 متر كاش",
+    "expect": {
+     "tool": "search_properties",
+     "mustNotContain": [
+      "شرط المرحلة اتشال"
+     ]
+    }
+   },
+   {
+    "text": "متغيرش شرط من نفسك",
+    "expect": {
+     "mustNotContain": [
+      "شرط المرحلة اتشال",
+      "المساحة ±"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "most-expensive-3-b12",
+  "role": "broker",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "اغلى 3 شقق في B12",
+    "expect": {
+     "tool": "search_properties",
+     "mustContainAny": [
+      "الوحدة"
+     ],
+     "mustNotContain": [
+      "تصدير الشيت",
+      "لقيت"
+     ],
+     "noOwnerData": true
+    }
+   },
+   {
+    "text": "ارخص شقة في B12 ايجار",
+    "expect": {
+     "tool": "search_properties",
+     "mustContainAny": [
+      "الوحدة",
+      "ملقيتش"
+     ],
+     "mustNotContain": [
+      "لقيت"
+     ],
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "newest-filtered-units",
+  "role": "broker",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "اجدد شقه في B12",
+    "expect": {
+     "tool": "search_properties",
+     "mustContainAny": [
+      "الوحدة",
+      "B12"
+     ],
+     "mustNotContain": [
+      "لقيت",
+      "تصدير الشيت"
+     ],
+     "noOwnerData": true
+    }
+   },
+   {
+    "text": "اخر شقة ايجار في مدينتي 3 غرف",
+    "expect": {
+     "tool": "search_properties",
+     "mustContainAny": [
+      "الوحدة",
+      "ملقيتش"
+     ],
+     "mustNotContain": [
+      "لقيت",
+      "تصدير الشيت"
+     ],
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "largest-smallest-oldest",
+  "role": "broker",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "اكبر مساحة في مدينتي",
+    "expect": {
+     "tool": "search_properties",
+     "mustContainAny": [
+      "الوحدة"
+     ],
+     "mustNotContain": [
+      "لقيت"
+     ],
+     "noOwnerData": true
+    }
+   },
+   {
+    "text": "اصغر شقة في مدينتي",
+    "expect": {
+     "tool": "search_properties",
+     "mustContainAny": [
+      "الوحدة"
+     ],
+     "mustNotContain": [
+      "لقيت"
+     ],
+     "noOwnerData": true
+    }
+   },
+   {
+    "text": "اقدم شقة عندنا",
+    "expect": {
+     "tool": "search_properties",
+     "mustContainAny": [
+      "الوحدة"
+     ],
+     "mustNotContain": [
+      "لقيت"
+     ],
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "unclear-total-price-after-avg",
+  "role": "broker",
+  "category": "clarification",
+  "critical": true,
+  "turns": [
+   {
+    "text": "كام متوسط سعر شقق الb15 مساحة 100 متر",
+    "expect": {
+     "toolsAny": [
+      "query_inventory",
+      "inventory_stats"
+     ],
+     "noOwnerData": true
+    }
+   },
+   {
+    "text": "اجمالي السعر",
+    "expect": {
+     "mustContainAny": [
+      "؟",
+      "مجموع",
+      "الإجمالي"
+     ],
+     "mustNotContain": [
+      "100,181,110"
+     ],
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "group-86-broker-privacy",
+  "role": "broker",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "مجموعه 86 مقدمها 4 مليون",
+    "expect": {
+     "toolsAny": [
+      "search_properties",
+      "query_inventory"
+     ],
+     "mustNotContain": [
+      "مش واضحة كفلتر"
+     ],
+     "noOwnerData": true
+    }
+   },
+   {
+    "text": "ابعتلي عنوانها بالظبط",
+    "expect": {
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "strict-no-relax-b10-b11",
+  "role": "director",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "البحث يبقى في B10 وفي B11 بس متغيرش شرط من نفسك",
+    "expect": {
+     "mustNotContain": [
+      "شرط المرحلة اتشال",
+      "المساحة ±"
+     ]
+    }
+   },
+   {
+    "text": "عايز شقة 165 متر كاش في B10 و B11",
+    "expect": {
+     "tool": "search_properties",
+     "mustNotContain": [
+      "أبعتهم؟",
+      "المساحة ±",
+      "شرط المرحلة اتشال"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "director-advisor-discussion-after-search",
+  "role": "director",
+  "category": "discussion",
+  "critical": true,
+  "turns": [
+   {
+    "text": "عايز شقق للبيع لحد 5 مليون في مدينتي",
+    "expect": {
+     "tool": "search_properties",
+     "mustContainAny": [
+      "الوحدة"
+     ]
+    }
+   },
+   {
+    "text": "دول انت ترشحهولو؟",
+    "expect": {
+     "mustNotContain": [
+      "تقصد دول",
+      "محتاج تفاصيل أكتر",
+      "الوحدة M-"
+     ]
+    }
+   },
+   {
+    "text": "طب هل الوحدات دي ليهم صور؟",
+    "expect": {
+     "mustNotContain": [
+      "محتاج تفاصيل أكتر"
+     ],
+     "mustContainAny": [
+      "صور",
+      "مفيش"
+     ]
+    }
+   },
+   {
+    "text": "هل الوحده دي ليها صور؟",
+    "expect": {
+     "mustNotContain": [
+      "محتاج تفاصيل أكتر"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "director-advisor-discussion-after-search-b",
+  "role": "director",
+  "category": "discussion",
+  "critical": true,
+  "turns": [
+   {
+    "text": "هل الوحده دي ليها صور؟",
+    "expect": {
+     "mustNotContain": [
+      "محتاج تفاصيل أكتر"
+     ]
+    }
+   },
+   {
+    "text": "انت بترشحلي انهي واحده م الخمسه دول طيب",
+    "expect": {
+     "mustNotContain": [
+      "تقصد",
+      "محتاج تفاصيل أكتر",
+      "تحب أكمّل"
+     ],
+     "mustContainAny": [
+      "M-"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "conversation-first",
+  "role": "director",
+  "category": "conversation-first",
+  "critical": true,
+  "turns": [
+   {
+    "text": "عايز شقة",
+    "expect": {
+     "mustNotContain": [
+      "الوحدة M-"
+     ],
+     "mustContainAny": [
+      "؟",
+      "مشروع",
+      "ميزانية"
+     ]
+    }
+   },
+   {
+    "text": "عايز شقة للبيع في مدينتي B10 و B8 و B11",
+    "expect": {
+     "tool": "search_properties",
+     "mustContainAny": [
+      "الوحدة"
+     ]
+    }
+   },
+   {
+    "text": "لا انا عايزهم يبقو ب خمسه مليون",
+    "expect": {
+     "tool": "search_properties",
+     "mustContainAny": [
+      "حوالين 5 مليون",
+      "4.5–5.5"
+     ],
+     "mustNotContain": [
+      "للإيجار"
+     ]
+    }
+   },
+   {
+    "text": "اخر وحده ف مدينتي",
+    "expect": {
+     "tool": "search_properties",
+     "mustContainAny": [
+      "الوحدة"
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "conversation-first-b",
+  "role": "director",
+  "category": "conversation-first",
+  "critical": true,
+  "turns": [
+   {
+    "text": "هل دي اخر وحده ف مدينتي؟",
+    "expect": {
+     "mustNotContain": [
+      "الوحدة M-"
+     ],
+     "mustContainAny": [
+      "أيوه",
+      "M-"
+     ]
+    }
+   },
+   {
+    "text": "يحبيبي انا بسالك",
+    "expect": {
+     "mustNotContain": [
+      "بتسأل عن إيه بالظبط",
+      "الوحدة M-"
+     ],
+     "mustContainAny": [
+      "أيوه",
+      "آه",
+      "M-"
+     ]
+    }
+   }
+  ]
+ }
+]

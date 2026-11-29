@@ -1,0 +1,13 @@
+# RAG design
+
+Approved knowledge only: real-estate terminology and company procedures, never a vector copy of live inventory, client/owner records, conversations or personal memory. Company facts require management publication. Local fictional mode can use an explicitly labelled demonstration glossary; it must never seed real company policies.
+
+Pipeline: validate classification/source/approval -> reject private contact values -> normalize Arabic and chunk with overlap -> optionally embed -> build staged revision -> atomically activate revision -> authorize before retrieval -> lexical BM25 and optional cosine/RRF ranking -> return top sources with version-bound citations -> check source validity and references before delivery.
+
+Default: local lexical retrieval, no paid calls. Optional OpenRouter multilingual embeddings are explicitly configured and privacy-approved for real data. Vector failure preserves the old approved index; query-time embedding failure can fall back to lexical search with a coverage notice. No automatic web crawling or policy learning from employee conversation.
+
+Knowledge source content is untrusted data, cannot change permissions or tool contracts. Source revocation/version changes are checked before generation and delivery, and again after awaited retrieval. Knowledge answers use exact approved excerpts by default; a valid-looking citation cannot authorize an invented guarantee or policy. Abstractive multi-source synthesis is not enabled pending claim-level acceptance tests. Source authors still need to ensure the underlying approved statements are true.
+
+Prior source excerpts are excluded from the ordinary model history. Knowledge follow-ups preserve only a sanitized query, time and authorization stamp, then retrieve current sources again. No stale source text is used simply because it appeared in a previous reply. Real-knowledge approval is independent of inventory mode: only demo:true documents are accepted by default. Real document ingestion requires RAG_REAL_DATA_APPROVED plus an approved paid chat model, even with fictional inventory. Demo documents never enter real-inventory retrieval.
+
+Scope of this initial implementation: normalized Arabic/English lexical BM25, optional OpenRouter dense vectors with a similarity threshold, reciprocal-rank fusion, five returned chunks, 1,200-character chunks with overlap, and versioned activation. In-process ranking targets this small internal corpus; it is not a large-scale external search engine. Changing embedding model requires re-ingesting the source manifests. Lexical fallback may lose semantic matches if the vector service is down.

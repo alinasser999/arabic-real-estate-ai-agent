@@ -1,0 +1,34 @@
+node_modules/
+.venv-speech/
+.venv-chatterbox/
+.venv-qwen/
+.venv-speech-eval/
+dist/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+var/
+coverage/
+*.log
+
+# Local data and secrets
+*.db
+*.db-*
+sheet-qa-results.json
+.remember/
+**/leader-bot-*.json
+**/*service-account*.json
+work/**/.env*
+demo-eval-results.json
+conversation-eval-results.json
+redteam-results.json
+var-eval/
+
+# Secrets and scratch
+secrets/
+scratchpad/
+work/
+*.pem
+*.key

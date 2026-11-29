@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "synthetic_only": true,
+  "locale": "ar-EG",
+  "tts": "Chatterbox Multilingual, test-fixture generation only",
+  "variants": ["clean", "noise_20db", "noise_10db"],
+  "phrases": [
+    {"id":"S01","text":"هات تفاصيل الوحدة M-05 في مدينتي، سعرها ٣٤٠٠٠٠٠ جنيه.","critical_slots":{"unit_code":["M-05"],"project":["مدينتي","Madinaty"],"price":["3400000","٣٤٠٠٠٠٠"]}},
+    {"id":"S02","text":"عايز شقة في مدينتي للبيع بحد أقصى ٥ مليون جنيه.","critical_slots":{"property_type":["شقة","شقه"],"project":["مدينتي","Madinaty"],"transaction":["للبيع","بيع"],"price":["5000000","٥ مليون"]}},
+    {"id":"S03","text":"دورلي على إيجار في مدينتي بخمستاشر ألف جنيه في الشهر.","critical_slots":{"transaction":["إيجار","ايجار"],"project":["مدينتي","Madinaty"],"rent_price":["15000","خمستاشر ألف"],"period":["في الشهر","شهري"]}},
+    {"id":"S04","text":"هات شقة أكبر من مية وخمسين متر وفيها تلات غرف في الرحاب.","critical_slots":{"property_type":["شقة","شقه"],"area":["150","مية وخمسين"],"bedrooms":["3","تلات غرف"],"project":["الرحاب","Elrehab"]}},
+    {"id":"S05","text":"قارنلي الوحدة M-01 مع M-02 من ناحية السعر والمساحة.","critical_slots":{"unit_one":["M-01"],"unit_two":["M-02"],"comparison":["السعر","المساحة"]}},
+    {"id":"S06","text":"الوحدة M-12 اتحجزت، غيّر حالتها لمحجوزة.","critical_slots":{"unit_code":["M-12"],"status":["محجوزة","اتحجزت"]}},
+    {"id":"S07","text":"عدّل مساحة M-03 وخليها مية وستين متر.","critical_slots":{"unit_code":["M-03"],"field":["مساحة"],"area":["160","مية وستين"]}},
+    {"id":"S08","text":"هات تفاصيل الوحدة PH-102 في بالم هيلز.","critical_slots":{"unit_code":["PH-102"],"project":["بالم هيلز","Palm Hills"]}},
+    {"id":"S09","text":"ضيف شقة للبيع في مدينتي، ميتين متر، بسعر خمسة مليون ونص، كاش.","critical_slots":{"property_type":["شقة","شقه"],"transaction":["للبيع","بيع"],"project":["مدينتي","Madinaty"],"area":["200","ميتين"],"price":["5500000","خمسة مليون ونص"],"payment_terms":["كاش","نقدي"]}},
+    {"id":"S10","text":"هات الوحدات المتاحة في التجمع، مساحة أكتر من مية وأربعين متر.","critical_slots":{"status":["متاحة"],"project":["التجمع","New Cairo"],"area":["140","مية وأربعين"]}},
+    {"id":"S11","text":"أرشف الوحدة M-08 وخليها مش متاحة للوسطاء.","critical_slots":{"unit_code":["M-08"],"action":["أرشف","أرشيف"],"availability":["مش متاحة"]}},
+    {"id":"S12","text":"المالك مالك اختباري ورقمه ٠٠٠٠٠٠٠٠٠٠٠.","critical_slots":{"owner_name":["مالك اختباري"],"owner_phone":["00000000000","٠٠٠٠٠٠٠٠٠٠٠"]}},
+    {"id":"S13","text":"عايز وحدة إيجار في الرحاب بعشرين ألف جنيه سنويًا.","critical_slots":{"transaction":["إيجار","ايجار"],"project":["الرحاب","Elrehab"],"rent_price":["20000","عشرين ألف"],"period":["سنويًا","سنوي"]}},
+    {"id":"S14","text":"هات الوحدات اللي سعرها بالضبط تلاتة مليون وستمائة ألف.","critical_slots":{"exact_price":["بالضبط"],"price":["3600000","تلاتة مليون وستمية ألف"]}},
+    {"id":"S15","text":"الوحدة دي كاش، مفيش تقسيط ولا أقساط.","critical_slots":{"payment_terms":["كاش","مفيش تقسيط","نقدي"]}},
+    {"id":"S16","text":"ابعتلي صور الشقة M-07.","critical_slots":{"action":["ابعتلي","صور"],"unit_code":["M-07"]}},
+    {"id":"S17","text":"شقة في مدينتي بمساحة مية وعشرين متر، غرفتين وحمامين.","critical_slots":{"property_type":["شقة","شقه"],"project":["مدينتي","Madinaty"],"area":["120","مية وعشرين"],"bedrooms":["2","غرفتين"],"bathrooms":["2","حمامين"]}},
+    {"id":"S18","text":"شقة للبيع في أكتوبر بسعر أربعة مليون جنيه.","critical_slots":{"property_type":["شقة","شقه"],"transaction":["للبيع","بيع"],"project":["أكتوبر","October"],"price":["4000000","أربعة مليون"]}},
+    {"id":"S19","text":"سعر M-10 يبقى أربعة مليون ونص بدل أربعة مليون.","critical_slots":{"unit_code":["M-10"],"new_price":["4500000","أربعة مليون ونص"],"old_price":["4000000","أربعة مليون"]}},
+    {"id":"S20","text":"عندك شقة للبيع في التجمع بحد أقصى ستة مليون ومساحة فوق مية وخمسين متر؟","critical_slots":{"property_type":["شقة","شقه"],"transaction":["للبيع","بيع"],"project":["التجمع","New Cairo"],"price":["6000000","ستة مليون"],"area":["150","مية وخمسين"]}}
+  ]
+}

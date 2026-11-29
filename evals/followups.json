@@ -1,0 +1,42 @@
+[
+  {
+    "id": "focus-unit-photos",
+    "role": "director",
+    "category": "followup",
+    "critical": true,
+    "turns": [
+      { "text": "M-01", "expect": { "tool": "get_property_details" } },
+      { "text": "عندها صور؟", "expect": { "noOwnerData": true } }
+    ]
+  },
+  {
+    "id": "missing-code-abk",
+    "role": "director",
+    "category": "followup",
+    "critical": true,
+    "turns": [
+      { "text": "صور وحده m250", "expect": { "noOwnerData": true } },
+      { "text": "طيب هات تفاصيل M-01", "expect": { "tool": "get_property_details" } }
+    ]
+  },
+  {
+    "id": "newest-apartment-vs-unit",
+    "role": "director",
+    "category": "search",
+    "critical": true,
+    "turns": [
+      { "text": "ابعتلي اخر شقه نزلت", "expect": { "tool": "search_properties" } },
+      { "text": "واخر وحده عموما؟", "expect": { "tool": "search_properties" } }
+    ]
+  },
+  {
+    "id": "broker-furnished-b11-3bed-2bath",
+    "role": "broker",
+    "category": "search",
+    "critical": true,
+    "turns": [
+      { "text": "عايزه شقه ايجار مفروش فرش فندقي ف B11 3 غرف و2 حمام", "expect": { "tool": "search_properties", "noOwnerData": true } },
+      { "text": "عندها صور؟", "expect": { "noOwnerData": true } }
+    ]
+  }
+]

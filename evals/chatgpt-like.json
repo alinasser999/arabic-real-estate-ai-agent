@@ -1,0 +1,19 @@
+[{"id":"five-million-correction","role":"director","category":"conversation","critical":true,"turns":[
+ {"text":"عايز شقق في مدينتي في B10 و B8 و B11 للبيع","expect":{"tool":"search_properties"}},
+ {"text":"لا انا عايزهم يبقو ب خمسه مليون","expect":{"tool":"search_properties","mustNotContain":["شهريًا","محتاج تفاصيل أكتر"]}}]},
+ {"id":"recommend-from-shown","role":"director","category":"conversation","critical":true,"turns":[
+ {"text":"هات شقق للبيع في مدينتي لحد 5 مليون","expect":{"tool":"search_properties"}},
+ {"text":"دول انت ترشحهولو؟","expect":{"mustNotContain":["تقصد","محتاج تفاصيل أكتر","الوحدة M-"]}},
+ {"text":"انت بترشحلي انهي واحده م الخمسه دول طيب","expect":{"mustNotContain":["محتاج تفاصيل أكتر","الوحدة M-"],"mustContainAny":["M-"]}},
+ {"text":"طب هل الوحدات دي ليهم صور؟","expect":{"mustNotContain":["محتاج تفاصيل أكتر","محتاج شرط"]}}]},
+ {"id":"last-unit-followup","role":"director","category":"conversation","critical":true,"turns":[
+ {"text":"اخر وحده ف مدينتي","expect":{"toolsAny":["search_properties","get_property_details","query_inventory"]}},
+ {"text":"هل دي اخر وحده ف مدينتي؟","expect":{"mustNotContain":["الوحدة M-","محتاج تفاصيل أكتر"],"mustContainAny":["أيوه","ايوه","آه","اه","أه","هي آخر","هي اخر","لأ","لا"]}},
+ {"text":"يحبيبي انا بسالك","expect":{"noTool":true,"mustNotContain":["بتسأل عن إيه","تقصد","محتاج تفاصيل أكتر"]}}]},
+ {"id":"free-chat-expert","role":"broker","category":"conversation","critical":true,"turns":[
+ {"text":"صباح الخير عامل ايه","expect":{"noTool":true}},
+ {"text":"ايه الفرق بين نص تشطيب والسوبر لوكس؟","expect":{"noTool":true,"mustNotContain":["محتاج تفاصيل أكتر"]}},
+ {"text":"طب العميل محتار بين كاش وقسط، تنصحه بايه؟","expect":{"noTool":true,"mustNotContain":["محتاج تفاصيل أكتر"]}}]},
+ {"id":"vague-asks-back","role":"broker","category":"conversation","critical":true,"turns":[
+ {"text":"عايز شقة","expect":{"noTool":true,"mustNotContain":["الوحدة M-"]}},
+ {"text":"في مدينتي بيع لحد 4 مليون","expect":{"tool":"search_properties","noOwnerData":true}}]}]

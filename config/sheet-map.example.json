@@ -1,0 +1,35 @@
+{
+  "spreadsheetId": "REPLACE_WITH_COMPANY_TEST_WORKBOOK_ID",
+  "tabs": [{
+    "title": "Madinaty",
+    "sheetId": 0,
+    "project": "Madinaty",
+    "headerRow": 1,
+    "columns": {
+      "code": {"index": 0, "header": "code"},
+      "transaction": {"index": 1, "header": "نوع العملية"},
+      "type": {"index": 2, "header": "نوع العقار"},
+      "address": {"index": 3, "header": "العنوان"},
+      "area": {"index": 4, "header": "المساحة"},
+      "price": {"index": 5, "header": "السعر"},
+      "status": {"index": 6, "header": "الحالة"},
+      "ownerName": {"index": 7, "header": "اسم المالك"},
+      "ownerPhone": {"index": 8, "header": "رقم المالك"},
+      "images": {"index": 9, "header": "الصور"},
+      "aiTouched": {"index": 10, "header": "AI"},
+      "paymentTerms": {"index": 11, "header": "شروط السداد"},
+      "rentPeriod": {"index": 12, "header": "فترة الإيجار"},
+      "view": {"index": 13, "header": "الاطلالة"},
+      "lastUpdate": {"index": 14, "header": "آخر تحديث"},
+      "paid": {"index": 15, "header": "المدفوع"},
+      "monthlyInstallment": {"index": 16, "header": "القسط الشهري"},
+      "yearlyInstallment": {"index": 17, "header": "القسط السنوي"},
+      "overage": {"index": 18, "header": "الأوفر"}
+    },
+    "values": {
+      "transaction": {"بيع": "sale", "إيجار": "rent"},
+      "status": {"متاح": "available", "محجوز": "reserved", "مباع": "sold", "مؤجر": "rented", "مؤرشف": "archived"},
+      "rentPeriod": {"شهري": "month", "سنوي": "year"}
+    }
+  }]
+}

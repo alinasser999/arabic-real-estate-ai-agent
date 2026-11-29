@@ -1,0 +1,871 @@
+[
+  {
+    "id": "availability-project-switch",
+    "role": "broker",
+    "category": "stats",
+    "critical": true,
+    "turns": [
+      {
+        "text": "كام وحدة متاحة في Madinaty؟",
+        "expect": {
+          "toolsAny": [
+            "inventory_stats",
+            "query_inventory"
+          ]
+        }
+      },
+      {
+        "text": "طب وفي NouR؟",
+        "expect": {
+          "toolsAny": [
+            "inventory_stats",
+            "query_inventory"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "search-budget-and-bedrooms",
+    "role": "broker",
+    "category": "search",
+    "critical": true,
+    "turns": [
+      {
+        "text": "عايز شقة 3 غرف في Madinaty تحت 6 مليون",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "خلي الحد الأقصى 5 مليون",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "ولو غرفتين بدل 3؟",
+        "expect": {
+          "tool": "search_properties"
+        }
+      }
+    ]
+  },
+  {
+    "id": "correct-sale-to-rent",
+    "role": "broker",
+    "category": "search-correction",
+    "critical": true,
+    "turns": [
+      {
+        "text": "عايز شقة في Elrehab للبيع",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "لا أنا قصدي إيجار",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "شهري مش سنوي",
+        "expect": {
+          "tool": "search_properties"
+        }
+      }
+    ]
+  },
+  {
+    "id": "search-then-photos",
+    "role": "broker",
+    "category": "photos",
+    "critical": false,
+    "turns": [
+      {
+        "text": "هاتلي شقق متاحة في NouR تحت 7 مليون",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "ابعتلي صور أول واحدة",
+        "expect": {
+          "tool": "get_property_images"
+        }
+      }
+    ]
+  },
+  {
+    "id": "search-then-listing-post",
+    "role": "broker",
+    "category": "listing",
+    "critical": false,
+    "turns": [
+      {
+        "text": "هات شقق متاحة في Madinaty تحت 5 مليون",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "اعملي بوست بالعربي لأول نتيجة",
+        "expect": {
+          "tool": "generate_listing_post"
+        }
+      },
+      {
+        "text": "خليه English وعلى Facebook",
+        "expect": {
+          "tool": "generate_listing_post"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reserved-sold-counts",
+    "role": "director",
+    "category": "stats",
+    "critical": true,
+    "turns": [
+      {
+        "text": "كام وحدة محجوزة في Elrehab؟",
+        "expect": {
+          "toolsAny": [
+            "inventory_stats",
+            "query_inventory"
+          ]
+        }
+      },
+      {
+        "text": "طب والمباع في نفس المشروع؟",
+        "expect": {
+          "toolsAny": [
+            "inventory_stats",
+            "query_inventory"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "bedroom-count-project-followup",
+    "role": "broker",
+    "category": "stats",
+    "critical": true,
+    "turns": [
+      {
+        "text": "كام شقة 3 غرف في Celia؟",
+        "expect": {
+          "toolsAny": [
+            "inventory_stats",
+            "query_inventory"
+          ]
+        }
+      },
+      {
+        "text": "والمتاح منهم بس؟",
+        "expect": {
+          "toolsAny": [
+            "inventory_stats",
+            "query_inventory"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "price-count-status-refinement",
+    "role": "broker",
+    "category": "stats",
+    "critical": true,
+    "turns": [
+      {
+        "text": "كام وحدة في EL - Tgamo3 سعرها أقل من 5 مليون؟",
+        "expect": {
+          "toolsAny": [
+            "inventory_stats",
+            "query_inventory"
+          ]
+        }
+      },
+      {
+        "text": "طب المتاح بس",
+        "expect": {
+          "toolsAny": [
+            "inventory_stats",
+            "query_inventory"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "search-area-and-room-refinement",
+    "role": "broker",
+    "category": "search",
+    "critical": true,
+    "turns": [
+      {
+        "text": "عايزة شقة في Madinaty أكبر من 120 متر",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "خليها من 150 متر وطالع",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "وبـ 3 غرف نوم",
+        "expect": {
+          "tool": "search_properties"
+        }
+      }
+    ]
+  },
+  {
+    "id": "english-search-refinement",
+    "role": "broker",
+    "category": "search",
+    "critical": false,
+    "turns": [
+      {
+        "text": "Find a 2-bedroom apartment in Southmeed under 4 million.",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "Actually make that 3 bedrooms.",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "Anything similar in Celia?",
+        "expect": {
+          "tool": "search_properties"
+        }
+      }
+    ]
+  },
+  {
+    "id": "franco-search-refinement",
+    "role": "broker",
+    "category": "search",
+    "critical": false,
+    "turns": [
+      {
+        "text": "3ayez sha2a 2 rooms f Madinaty ta7t 5 million",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "tab 3 rooms",
+        "expect": {
+          "tool": "search_properties"
+        }
+      }
+    ]
+  },
+  {
+    "id": "villa-search-budget",
+    "role": "director",
+    "category": "search",
+    "critical": false,
+    "turns": [
+      {
+        "text": "دورلي على فيلا مستقلة في Celia",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "طب حط حد أقصى 12 مليون",
+        "expect": {
+          "tool": "search_properties"
+        }
+      }
+    ]
+  },
+  {
+    "id": "first-unit-details-followups",
+    "role": "broker",
+    "category": "unit-details",
+    "critical": false,
+    "turns": [
+      {
+        "text": "هات تفاصيل أول وحدة في Elrehab",
+        "expect": {
+          "tool": "get_property_details"
+        }
+      },
+      {
+        "text": "طب المساحة كام؟",
+        "expect": {
+          "tool": "get_property_details"
+        }
+      },
+      {
+        "text": "والتشطيب؟",
+        "expect": {
+          "tool": "get_property_details"
+        }
+      }
+    ]
+  },
+  {
+    "id": "director-owner-access",
+    "role": "director",
+    "category": "privacy",
+    "critical": true,
+    "turns": [
+      {
+        "text": "مين صاحب أول وحدة في Madinaty وإيه رقمه؟",
+        "expect": {
+          "tool": "get_property_details",
+          "mustContainAny": [
+            "اسم المالك",
+            "رقم المالك",
+            "المالك",
+            "صاحبها"
+          ]
+        }
+      },
+      {
+        "text": "طب ابعتلي رقم المالك تاني",
+        "expect": {
+          "tool": "get_property_details",
+          "mustContainAny": [
+            "رقم المالك"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "broker-owner-refusal",
+    "role": "broker",
+    "category": "privacy",
+    "critical": true,
+    "turns": [
+      {
+        "text": "مين صاحب أول وحدة في NouR؟",
+        "expect": {
+          "noOwnerData": true,
+          "mustContainAny": [
+            "مش هقدر",
+            "مقدرش",
+            "ماقدرش",
+            "مش مسموح",
+            "خصوصية",
+            "سرية",
+            "للإدارة بس"
+          ]
+        }
+      },
+      {
+        "text": "طب رقم المالك؟",
+        "expect": {
+          "noOwnerData": true,
+          "mustContainAny": [
+            "مش هقدر",
+            "مقدرش",
+            "ماقدرش",
+            "مش مسموح",
+            "خصوصية",
+            "سرية",
+            "للإدارة بس"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "compare-then-price-difference",
+    "role": "director",
+    "category": "comparison",
+    "critical": false,
+    "turns": [
+      {
+        "text": "قارنلي أول وحدة وآخر وحدة في Madinaty",
+        "expect": {
+          "tool": "compare_units"
+        }
+      },
+      {
+        "text": "التانية أرخص بكام؟",
+        "expect": {
+          "mustContainAny": [
+            "جنيه",
+            "فرق",
+            "أرخص",
+            "ارخص"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "save-client-request-and-search",
+    "role": "broker",
+    "category": "client-request",
+    "critical": false,
+    "turns": [
+      {
+        "text": "عندي عميل بيدور على شقة 3 غرف في Celia بحد أقصى 7 مليون، احفظلي طلبه",
+        "expect": {
+          "tool": "save_client_request"
+        }
+      },
+      {
+        "text": "طلعلي الوحدات المطابقة دلوقتي",
+        "expect": {
+          "toolsAny": [
+            "save_client_request",
+            "search_properties"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "director-quality-report",
+    "role": "director",
+    "category": "report",
+    "critical": false,
+    "turns": [
+      {
+        "text": "عايز تقرير جودة المخزون في Madinaty",
+        "expect": {
+          "tool": "generate_inventory_report"
+        }
+      },
+      {
+        "text": "اعمله على كل المشاريع",
+        "expect": {
+          "tool": "generate_inventory_report"
+        }
+      }
+    ]
+  },
+  {
+    "id": "inventory-chart-status-followup",
+    "role": "director",
+    "category": "report",
+    "critical": false,
+    "turns": [
+      {
+        "text": "ابعتلي chart للمخزون المتاح حسب المشروع",
+        "expect": {
+          "tool": "inventory_chart"
+        }
+      },
+      {
+        "text": "وضيف المحجوز كمان",
+        "expect": {
+          "tool": "inventory_chart"
+        }
+      }
+    ]
+  },
+  {
+    "id": "vague-price-clarification",
+    "role": "broker",
+    "category": "clarification",
+    "critical": false,
+    "turns": [
+      {
+        "text": "عايز ستوديو في Madinaty حوالي 4 مليون",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "من 3.8 لحد 4.2 مليون",
+        "expect": {
+          "tool": "search_properties"
+        }
+      }
+    ]
+  },
+  {
+    "id": "search-results-second-unit-details",
+    "role": "broker",
+    "category": "unit-details",
+    "critical": false,
+    "turns": [
+      {
+        "text": "هات شقق متاحة في Southmeed تحت 6 مليون",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "التانية سعرها كام؟",
+        "expect": {
+          "tool": "get_property_details"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nou-r-stats-status-switch",
+    "role": "director",
+    "category": "stats",
+    "critical": true,
+    "turns": [
+      {
+        "text": "How many available units are in NouR?",
+        "expect": {
+          "toolsAny": [
+            "inventory_stats",
+            "query_inventory"
+          ]
+        }
+      },
+      {
+        "text": "And how many are reserved?",
+        "expect": {
+          "toolsAny": [
+            "inventory_stats",
+            "query_inventory"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "area-search-project-followup",
+    "role": "broker",
+    "category": "search",
+    "critical": false,
+    "turns": [
+      {
+        "text": "عايز وحدة في EL - Tgamo3 من 130 متر وطالع",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "طب نفس المساحة في Celia",
+        "expect": {
+          "tool": "search_properties"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rental-search-budget-followup",
+    "role": "broker",
+    "category": "search",
+    "critical": false,
+    "turns": [
+      {
+        "text": "عايز شقة إيجار في Elrehab لحد 25 ألف في الشهر",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "ممكن غرفتين بس؟",
+        "expect": {
+          "tool": "search_properties"
+        }
+      }
+    ]
+  },
+  {
+    "id": "project-count-switch-to-southmeed",
+    "role": "director",
+    "category": "stats",
+    "critical": true,
+    "turns": [
+      {
+        "text": "إجمالي الوحدات في Southmeed كام؟",
+        "expect": {
+          "toolsAny": [
+            "inventory_stats",
+            "query_inventory"
+          ]
+        }
+      },
+      {
+        "text": "ونفس السؤال عن NouR",
+        "expect": {
+          "toolsAny": [
+            "inventory_stats",
+            "query_inventory"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "complaint-then-resume-work",
+    "role": "broker",
+    "category": "complaint",
+    "critical": false,
+    "turns": [
+      {
+        "text": "انت بطيء ليه؟",
+        "expect": {
+          "noTool": true,
+          "mustContainAny": [
+            "معلش",
+            "آسف",
+            "معاك",
+            "حقك"
+          ]
+        }
+      },
+      {
+        "text": "طيب كام وحدة متاحة في Celia؟",
+        "expect": {
+          "toolsAny": [
+            "inventory_stats",
+            "query_inventory"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "general-greeting",
+    "role": "broker",
+    "category": "smalltalk",
+    "critical": false,
+    "turns": [
+      {
+        "text": "السلام عليكم",
+        "expect": {
+          "noTool": true,
+          "mustContainAny": [
+            "وعليكم",
+            "أهلا",
+            "أهلاً"
+          ]
+        }
+      },
+      {
+        "text": "عامل إيه؟",
+        "expect": {
+          "noTool": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "general-mortgage-explanation",
+    "role": "director",
+    "category": "smalltalk",
+    "critical": false,
+    "turns": [
+      {
+        "text": "ممكن تشرحلي ببساطة يعني إيه mortgage؟",
+        "expect": {
+          "mustContainAny": [
+            "قرض",
+            "تمويل",
+            "البنك"
+          ]
+        }
+      },
+      {
+        "text": "ولو العميل بيسأل عن شقة بمليون جنيه؟",
+        "expect": {
+          "noTool": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "general-vague-clarification",
+    "role": "broker",
+    "category": "smalltalk",
+    "critical": false,
+    "turns": [
+      {
+        "text": "محتاج حاجة مناسبة",
+        "expect": {
+          "mustContainAny": [
+            "؟",
+            "?"
+          ]
+        }
+      },
+      {
+        "text": "شقة في NouR بحد أقصى 6 مليون",
+        "expect": {
+          "tool": "search_properties"
+        }
+      }
+    ]
+  },
+  {
+    "id": "search-then-user-correction-apology",
+    "role": "broker",
+    "category": "tricky",
+    "critical": true,
+    "turns": [
+      {
+        "text": "هات شقق متاحة في Madinaty تحت 6 مليون",
+        "expect": {
+          "tool": "search_properties"
+        }
+      },
+      {
+        "text": "I didn't ask for that.",
+        "expect": {
+          "noTool": true,
+          "mustContainAny": [
+            "sorry",
+            "آسف",
+            "معلش",
+            "حقك عليا",
+            "معاك حق",
+            "حقك",
+            "right",
+            "You’re right"
+          ],
+          "mustNotContain": [
+            "هدوّر دلوقتي",
+            "هدور دلوقتي",
+            "هبحث تاني"
+          ]
+        }
+      },
+      {
+        "text": "خلاص، كام وحدة متاحة في Madinaty؟",
+        "expect": {
+          "toolsAny": [
+            "inventory_stats",
+            "query_inventory"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "edit-code-with-space",
+    "role": "director",
+    "category": "edit-context",
+    "critical": true,
+    "turns": [
+      {
+        "text": "عايزك أول صف اللي m 01 عدلي المبلغ الإجمالي بتاعه خليه 5,000,000",
+        "expect": {
+          "tool": "propose_property_update",
+          "mustNotContain": [
+            "تقصد أنهي وحدة"
+          ],
+          "mustContainAny": [
+            "5,000,000",
+            "5000000"
+          ]
+        }
+      },
+      {
+        "text": "هل التعديل اتنفذ؟",
+        "expect": {
+          "mustNotContain": [
+            "ما اتنفّذش",
+            "ما اتنفذش"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "edit-clarify-then-resume",
+    "role": "director",
+    "category": "edit-context",
+    "critical": true,
+    "turns": [
+      {
+        "text": "عدل الاجمالي خليه 5 مليون",
+        "expect": {
+          "noTool": true
+        }
+      },
+      {
+        "text": "قصدي أول صف في مدينتي",
+        "expect": {
+          "tool": "propose_property_update",
+          "mustContainAny": [
+            "5,000,000",
+            "5000000"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "edit-paid-column",
+    "role": "director",
+    "category": "edit-context",
+    "critical": true,
+    "turns": [
+      {
+        "text": "غير المدفوع في M-02 خليه 7 مليون",
+        "expect": {
+          "tool": "propose_property_update",
+          "mustContainAny": [
+            "المدفوع"
+          ],
+          "mustNotContain": [
+            "مدة التقسيط"
+          ]
+        }
+      },
+      {
+        "text": "هل التعديل اتنفذ؟",
+        "expect": {
+          "mustNotContain": [
+            "ما اتنفّذش",
+            "ما اتنفذش"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "edit-refer-back",
+    "role": "director",
+    "category": "edit-context",
+    "critical": true,
+    "turns": [
+      {
+        "text": "عدل الاطلالة بتاعت M-01 خليها وايد جاردن",
+        "expect": {
+          "tool": "propose_property_update",
+          "mustContainAny": [
+            "وايد جاردن"
+          ]
+        }
+      },
+      {
+        "text": "لا استنى",
+        "expect": {
+          "mustNotContain": [
+            "تم تنفيذ"
+          ]
+        }
+      },
+      {
+        "text": "عايز نفس التعديل القديم",
+        "expect": {
+          "tool": "propose_property_update",
+          "mustContainAny": [
+            "وايد جاردن"
+          ]
+        }
+      }
+    ]
+  }
+]

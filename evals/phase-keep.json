@@ -1,0 +1,3 @@
+[{"id":"phase-keep-cash","role":"broker","category":"search","critical":true,"turns":[
+ {"text":"عايز شقه فال b10 و b11 165 متر كاش","expect":{"tool":"search_properties"}},
+ {"text":"طب من غير كاش","expect":{"tool":"search_properties"}}]}]

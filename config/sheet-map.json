@@ -1,0 +1,204 @@
+{
+  "spreadsheetId": "YOUR_SPREADSHEET_ID",
+  "photosRootId": "YOUR_DRIVE_FOLDER_ID",
+  "tabs": [
+    {
+      "title": "Madinaty ",
+      "sheetId": 0,
+      "project": "Madinaty",
+      "headerRow": 1,
+      "columns": {
+        "code": {"index": 0, "header": "code"},
+        "phase": {"index": 7, "header": "المرحله"}, "status": {"index": 3, "header": "الحالة"},
+        "images": {"index": 4, "header": "PICS LINK رابط الصور"},
+        "transaction": {"index": 6, "header": "الخدمة"},
+        "address": {"index": 8, "header": "العنوان"},
+        "type": {"index": 9, "header": "نوع العقار"},
+        "area": {"index": 10, "header": "المساحة"},
+        "bedrooms": {"index": 12, "header": "عدد الغرف"},
+        "bathrooms": {"index": 13, "header": "عدد الحمامات"},
+        "view": {"index": 14, "header": "الاطلالة"},
+        "finishing": {"index": 15, "header": "تشطيب"},
+        "price": {"index": 16, "header": "الاجمالي"},
+        "lastUpdate": {"index": 5, "header": "اخر ابديت"},
+        "paid": {"index": 19, "header": "المدفوع"},
+        "monthlyInstallment": {"index": 20, "header": "القسط الشهرى"},
+        "yearlyInstallment": {"index": 21, "header": "القسط السنوى"},
+        "overage": {"index": 24, "header": "الاوفر"},
+        "paymentTerms": {"index": 22, "header": "مدة التقسيط"},
+        "ownerName": {"index": 26, "header": "اسم المالك"},
+        "ownerPhone": {"index": 27, "header": "رقم المالك"},
+        "aiTouched": {"index": 31, "header": "AI"}
+      },
+      "values": {
+        "transaction": {"بيع-كاش": "sale", "بيع-قسط": "sale"},
+        "status": {"AVAILABLE": "available", "SOLD": "sold", "RESERVED": "reserved", "HOLD": "reserved"}
+      }
+    },
+    {
+      "title": "NouR",
+      "sheetId": 1,
+      "project": "NouR",
+      "headerRow": 1,
+      "columns": {
+        "code": {"index": 0, "header": "code"},
+        "phase": {"index": 7, "header": "المرحلة"}, "status": {"index": 3, "header": "الحالة"},
+        "images": {"index": 4, "header": "PICS LINK رابط الصور"},
+        "transaction": {"index": 6, "header": "الخدمة"},
+        "address": {"index": 8, "header": "العنوان"},
+        "type": {"index": 9, "header": "نوع العقار"},
+        "area": {"index": 10, "header": "المساحة"},
+        "bedrooms": {"index": 12, "header": "عدد الغرف"},
+        "bathrooms": {"index": 13, "header": "عدد الحمامات"},
+        "view": {"index": 14, "header": "الاطلالة"},
+        "finishing": {"index": 15, "header": "تشطيب"},
+        "price": {"index": 16, "header": "الاجمالي"},
+        "lastUpdate": {"index": 5, "header": "اخر ابديت"},
+        "paid": {"index": 19, "header": "المدفوع"},
+        "monthlyInstallment": {"index": 20, "header": "القسط الشهرى"},
+        "yearlyInstallment": {"index": 21, "header": "القسط السنوى"},
+        "overage": {"index": 24, "header": "الاوفر"},
+        "paymentTerms": {"index": 22, "header": "مدة التقسيط"},
+        "ownerName": {"index": 26, "header": "اسم المالك"},
+        "ownerPhone": {"index": 27, "header": "رقم المالك"},
+        "aiTouched": {"index": 31, "header": "AI"}
+      },
+      "values": {
+        "transaction": {"بيع-كاش": "sale", "بيع-قسط": "sale"},
+        "status": {"AVAILABLE": "available", "SOLD": "sold", "RESERVED": "reserved", "HOLD": "reserved"}
+      }
+    },
+    {
+      "title": "Southmeed",
+      "sheetId": 2,
+      "project": "Southmeed",
+      "headerRow": 1,
+      "columns": {
+        "code": {"index": 0, "header": "code"},
+        "phase": {"index": 7, "header": "المرحلة"}, "status": {"index": 3, "header": "الحالة"},
+        "images": {"index": 4, "header": "PICS LINK رابط الصور"},
+        "transaction": {"index": 6, "header": "الخدمة"},
+        "address": {"index": 8, "header": "العنوان"},
+        "type": {"index": 9, "header": "نوع العقار"},
+        "area": {"index": 10, "header": "المساحة"},
+        "bedrooms": {"index": 12, "header": "عدد الغرف"},
+        "bathrooms": {"index": 13, "header": "عدد الحمامات"},
+        "view": {"index": 14, "header": "الاطلالة"},
+        "finishing": {"index": 15, "header": "تشطيب"},
+        "price": {"index": 16, "header": "الاجمالي"},
+        "lastUpdate": {"index": 5, "header": "اخر ابديت"},
+        "paid": {"index": 19, "header": "المدفوع"},
+        "monthlyInstallment": {"index": 20, "header": "القسط الشهرى"},
+        "yearlyInstallment": {"index": 21, "header": "القسط السنوى"},
+        "overage": {"index": 24, "header": "الاوفر"},
+        "paymentTerms": {"index": 22, "header": "مدة التقسيط"},
+        "ownerName": {"index": 26, "header": "اسم المالك"},
+        "ownerPhone": {"index": 27, "header": "رقم المالك"},
+        "aiTouched": {"index": 31, "header": "AI"}
+      },
+      "values": {
+        "transaction": {"بيع-كاش": "sale", "بيع-قسط": "sale"},
+        "status": {"AVAILABLE": "available", "SOLD": "sold", "RESERVED": "reserved", "HOLD": "reserved"}
+      }
+    },
+    {
+      "title": "Elrehab",
+      "sheetId": 3,
+      "project": "Elrehab",
+      "headerRow": 1,
+      "columns": {
+        "code": {"index": 0, "header": "code"},
+        "phase": {"index": 7, "header": "المرحلة"}, "status": {"index": 3, "header": "الحالة"},
+        "images": {"index": 4, "header": "PICS LINK رابط الصور"},
+        "transaction": {"index": 6, "header": "الخدمة"},
+        "address": {"index": 8, "header": "العنوان"},
+        "type": {"index": 9, "header": "نوع العقار"},
+        "area": {"index": 10, "header": "المساحة"},
+        "bedrooms": {"index": 12, "header": "عدد الغرف"},
+        "bathrooms": {"index": 13, "header": "عدد الحمامات"},
+        "view": {"index": 14, "header": "الاطلالة"},
+        "finishing": {"index": 15, "header": "تشطيب"},
+        "price": {"index": 16, "header": "الاجمالي"},
+        "lastUpdate": {"index": 5, "header": "اخر ابديت"},
+        "paid": {"index": 19, "header": "المدفوع"},
+        "monthlyInstallment": {"index": 20, "header": "القسط الشهرى"},
+        "yearlyInstallment": {"index": 21, "header": "القسط السنوى"},
+        "overage": {"index": 24, "header": "الاوفر"},
+        "paymentTerms": {"index": 22, "header": "مدة التقسيط"},
+        "ownerName": {"index": 26, "header": "اسم المالك"},
+        "ownerPhone": {"index": 27, "header": "رقم المالك"},
+        "aiTouched": {"index": 31, "header": "AI"}
+      },
+      "values": {
+        "transaction": {"بيع-كاش": "sale", "بيع-قسط": "sale"},
+        "status": {"AVAILABLE": "available", "SOLD": "sold", "RESERVED": "reserved", "HOLD": "reserved"}
+      }
+    },
+    {
+      "title": "Celia",
+      "sheetId": 4,
+      "project": "Celia",
+      "headerRow": 1,
+      "columns": {
+        "code": {"index": 0, "header": "code"},
+        "phase": {"index": 7, "header": "المرحلة"}, "status": {"index": 3, "header": "الحالة"},
+        "images": {"index": 4, "header": "PICS LINK رابط الصور"},
+        "transaction": {"index": 6, "header": "الخدمة"},
+        "address": {"index": 8, "header": "العنوان"},
+        "type": {"index": 9, "header": "نوع العقار"},
+        "area": {"index": 10, "header": "المساحة"},
+        "bedrooms": {"index": 12, "header": "عدد الغرف"},
+        "bathrooms": {"index": 13, "header": "عدد الحمامات"},
+        "view": {"index": 14, "header": "الاطلالة"},
+        "finishing": {"index": 15, "header": "تشطيب"},
+        "price": {"index": 16, "header": "الاجمالي"},
+        "lastUpdate": {"index": 5, "header": "اخر ابديت"},
+        "paid": {"index": 19, "header": "المدفوع"},
+        "monthlyInstallment": {"index": 20, "header": "القسط الشهرى"},
+        "yearlyInstallment": {"index": 21, "header": "القسط السنوى"},
+        "overage": {"index": 24, "header": "الاوفر"},
+        "paymentTerms": {"index": 22, "header": "مدة التقسيط"},
+        "ownerName": {"index": 26, "header": "اسم المالك"},
+        "ownerPhone": {"index": 27, "header": "رقم المالك"},
+        "aiTouched": {"index": 31, "header": "AI"}
+      },
+      "values": {
+        "transaction": {"بيع-كاش": "sale", "بيع-قسط": "sale"},
+        "status": {"AVAILABLE": "available", "SOLD": "sold", "RESERVED": "reserved", "HOLD": "reserved"}
+      }
+    },
+    {
+      "title": "EL - Tgamo3",
+      "sheetId": 5,
+      "project": "EL - Tgamo3",
+      "headerRow": 1,
+      "columns": {
+        "code": {"index": 0, "header": "code"},
+        "phase": {"index": 7, "header": "المرحلة"}, "status": {"index": 3, "header": "الحالة"},
+        "images": {"index": 4, "header": "PICS LINK رابط الصور"},
+        "transaction": {"index": 6, "header": "الخدمة"},
+        "address": {"index": 8, "header": "العنوان"},
+        "type": {"index": 9, "header": "نوع العقار"},
+        "area": {"index": 10, "header": "المساحة"},
+        "bedrooms": {"index": 12, "header": "عدد الغرف"},
+        "bathrooms": {"index": 13, "header": "عدد الحمامات"},
+        "view": {"index": 14, "header": "الاطلالة"},
+        "finishing": {"index": 15, "header": "تشطيب"},
+        "price": {"index": 16, "header": "الاجمالي"},
+        "lastUpdate": {"index": 5, "header": "اخر ابديت"},
+        "paid": {"index": 19, "header": "المدفوع"},
+        "monthlyInstallment": {"index": 20, "header": "القسط الشهرى"},
+        "yearlyInstallment": {"index": 21, "header": "القسط السنوى"},
+        "overage": {"index": 24, "header": "الاوفر"},
+        "paymentTerms": {"index": 22, "header": "مدة التقسيط"},
+        "ownerName": {"index": 26, "header": "اسم المالك"},
+        "ownerPhone": {"index": 27, "header": "رقم المالك"},
+        "aiTouched": {"index": 31, "header": "AI"}
+      },
+      "values": {
+        "transaction": {"بيع-كاش": "sale", "بيع-قسط": "sale"},
+        "status": {"AVAILABLE": "available", "SOLD": "sold", "RESERVED": "reserved", "HOLD": "reserved"}
+      }
+    }
+  ]
+}

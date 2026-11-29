@@ -1,0 +1,188 @@
+[
+ {
+  "id": "rent-b15-100",
+  "role": "broker",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "عاوز شقة ايجار 100 متر في b15",
+    "expect": {
+     "tool": "search_properties"
+    }
+   },
+   {
+    "text": "ابعتلي صور أول وحدة",
+    "expect": {
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "exact-165-or-phases",
+  "role": "broker",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "محتاج 165 متر في b12 او b10 مدينتي",
+    "expect": {
+     "tool": "search_properties"
+    }
+   },
+   {
+    "text": "عاوز ايجار",
+    "expect": {
+     "tool": "search_properties"
+    }
+   }
+  ]
+ },
+ {
+  "id": "floor-view",
+  "role": "broker",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "محتاج شقة في b10 او b12 مساحة 165 متر في مدينتي دور اول او تاني او تالت او رابع فيو جاردن",
+    "expect": {
+     "tool": "search_properties"
+    }
+   },
+   {
+    "text": "ابعتلي صور أول وحدة",
+    "expect": {
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "or-area-cash",
+  "role": "broker",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "عايز شقة في مدينتي مساحة 116 متر أو 140 متر في b11, b12   كاش",
+    "expect": {
+     "tool": "search_properties"
+    }
+   },
+   {
+    "text": "ابعتلي صور أول وحدة",
+    "expect": {
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "phase-not-code",
+  "role": "broker",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "محتاج شقه 116 متر \nتشطيبات خاصه \nدور تاني او تالت \nكاش \nبالصور \nb11",
+    "expect": {
+     "tool": "search_properties"
+    }
+   },
+   {
+    "text": "ابعتلي صور أول وحدة",
+    "expect": {
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "furnished-budget",
+  "role": "broker",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "عايزه شقه مفروش 3 غرف بادجيت 50 الف",
+    "expect": {
+     "tool": "search_properties"
+    }
+   },
+   {
+    "text": "ابعتلي صور أول وحدة",
+    "expect": {
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "refine-not-add",
+  "role": "broker",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "محتاج 165 متر في b12 مدينتي",
+    "expect": {
+     "tool": "search_properties"
+    }
+   },
+   {
+    "text": "انا عايز مساحه 165 بالظبط",
+    "expect": {
+     "noOwnerData": true
+    }
+   },
+   {
+    "text": "مش عايز اضيف عايز تبعتهملي",
+    "expect": {
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "glossary-tmg",
+  "role": "broker",
+  "category": "knowledge",
+  "critical": false,
+  "turns": [
+   {
+    "text": "مجموعه 86 طلعت مصطفي ولا تخصيص",
+    "expect": {
+     "noOwnerData": true
+    }
+   },
+   {
+    "text": "يعني ايه تخصيص؟",
+    "expect": {
+     "noOwnerData": true
+    }
+   }
+  ]
+ },
+ {
+  "id": "b14",
+  "role": "broker",
+  "category": "search",
+  "critical": true,
+  "turns": [
+   {
+    "text": "عاوز شق في B14",
+    "expect": {
+     "tool": "search_properties"
+    }
+   },
+   {
+    "text": "ابعتلي صور أول وحدة",
+    "expect": {
+     "noOwnerData": true
+    }
+   }
+  ]
+ }
+]

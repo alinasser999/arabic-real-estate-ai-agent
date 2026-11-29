@@ -1,0 +1,37 @@
+# systemd unit for Acme Realty agent (Telegram polling) on a Linux VPS.
+# Install (run on the server, not here):
+#   sudo useradd --system --home /opt/leader --shell /usr/sbin/nologin leader
+#   sudo cp deploy/leader-agent.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now leader-agent
+#   journalctl -u leader-agent -f
+# The app loads .env from WorkingDirectory (src/config.ts). Keep it chmod 600, owned by `leader`.
+
+[Unit]
+Description=Acme Realty internal agent (Telegram polling)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+User=leader
+Group=leader
+WorkingDirectory=/opt/leader
+ExecStart=/usr/bin/node dist/main.js
+# Restart after any exit, including crashes. Lock recovery is handled in src/runtime.ts.
+Restart=always
+RestartSec=5
+# main.ts handles SIGTERM by draining in-flight work before exit.
+KillSignal=SIGTERM
+TimeoutStopSec=30
+MemoryMax=700M
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/leader/var
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
